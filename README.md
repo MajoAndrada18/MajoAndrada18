@@ -11,7 +11,7 @@ Me gusta entender cómo funciona un negocio por dentro y convertir sus problemas
 ### En qué ando
 
 - **Giorgini Panetteria**: sistema de stock para una panadería, con cliente real. Hice todo el backend: la API y la base de datos.
-- **Turnero**: sistema de turnos online para negocios, con horarios disponibles y reservas sin superposición. En desarrollo.
+- **Agendame**: sistema de turnos online para negocios, con horarios disponibles y reservas sin superposición. En desarrollo.
 
 ### Contacto
 
