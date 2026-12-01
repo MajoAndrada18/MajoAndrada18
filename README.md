@@ -2,7 +2,7 @@
 
 Desarrolladora **backend** en Tucumán, Argentina. Terminé de cursar la Tecnicatura Universitaria en Programación en la UTN FRT.
 
-Me gusta entender cómo funciona un negocio por dentro y convertir sus problemas diarios en sistemas concretos: control de stock, turnos, reportes.
+Me gusta entender cómo funciona un negocio por dentro y convertir sus problemas diarios en sistemas concretos: control de stock, agendas de trabajo, reportes.
 
 ### Con qué trabajo
 
@@ -11,7 +11,7 @@ Me gusta entender cómo funciona un negocio por dentro y convertir sus problemas
 ### En qué ando
 
 - **Giorgini Panetteria**: sistema de stock para una panadería, con cliente real. Hice todo el backend: la API y la base de datos.
-- **Agendame**: sistema de turnos online para negocios, con horarios disponibles y reservas sin superposición. En desarrollo.
+- **Obra al día**: sistema de gestión para un electricista, con agenda de turnos, historial de trabajos por cliente, presupuestos y pagos. Lo desarrollo sola, con un usuario real. En desarrollo.
 
 ### Contacto
 
