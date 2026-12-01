@@ -16,3 +16,5 @@ Me gusta entender cómo funciona un negocio por dentro y convertir sus problemas
 ### Contacto
 
 📍 Tucumán, Argentina · Abierta a puestos backend / full stack jr, remoto o híbrido
+
+[LinkedIn](https://www.linkedin.com/in/majoandrada) · [Descargar CV](https://github.com/MajoAndrada18/portfolio/raw/main/cv.pdf)
